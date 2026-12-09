@@ -24,7 +24,6 @@ Set up a data pipeline to forecast electricity prices in Europe using models fro
 - [x] **Evaluation**: Set up evaluation metrics and visualization of forecasts and save them 
 - [x] **GPU capability**: Enable training of model with Google Colab kernel in VS code.
 - [x] **Model storage**: Add automatic saving of model checkpoints and syncing of saved models to Google Drive.
-- [x] Write script to calculate metrics and visualize forecasting results.
   - [x] Add to workflow manager
 - [ ] **Testing**: Implement full test suite
   - [x] Test data cleaning
@@ -39,15 +38,11 @@ Set up a data pipeline to forecast electricity prices in Europe using models fro
 
 ### Installation Instructions
 
-Pixi is used to mangage this repository's environment. Click the following link and follow instructions to install pixi: https://pixi.prefix.dev/latest/installation/. Then, in your terminal, run
-
-```
-pixi install
-```
+Pixi is used to mangage this repository's environment. Click the following link and follow instructions to install pixi: https://pixi.prefix.dev/latest/installation/. 
 
 ### Run Pipeline
 
-Default mode: 
+To run pipeline in default mode: 
 
 ```
 pixi run python run.py
